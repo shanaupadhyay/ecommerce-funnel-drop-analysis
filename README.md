@@ -63,9 +63,11 @@ graph LR
     C -->|"Drop: 29.77%"| D["💳 Checkout<br/>1,123 Sessions"]
     D -->|"Drop: 10.06%"| E["🎉 Confirmation<br/>1,010 Orders"]
 
-    style B fill:#f9d5e5,stroke:#8b0000,stroke-width:2px
-    style C fill:#d4edda,stroke:#155724,stroke-width:1px
-    style E fill:#cce5ff,stroke:#004085,stroke-width:2px
+    style A fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style B fill:#7f1d1d,stroke:#f87171,stroke-width:3px,color:#ffffff
+    style C fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#ffffff
+    style D fill:#1e293b,stroke:#475569,stroke-width:2px,color:#ffffff
+    style E fill:#1e3a8a,stroke:#60a5fa,stroke-width:2px,color:#ffffff
 ```
 
 ---
