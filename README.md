@@ -58,10 +58,10 @@ Using **Python, Pandas, and SciPy statistical tests**, this analysis isolates th
 
 ```mermaid
 graph LR
-    A["🏠 Home Page<br/>(5,000 Sessions)"] -->|Drop: 20.26%| B["📱 Product Page<br/>(3,987 Sessions)"]
-    B -->|⚠️ DROP: 59.89%<br/>(2,388 Lost Sessions)| C["🛒 Cart Page<br/>(1,599 Sessions)"]
-    C -->|Drop: 29.77%| D["💳 Checkout<br/>(1,123 Sessions)"]
-    D -->|Drop: 10.06%| E["🎉 Confirmation<br/>(1,010 Orders)"]
+    A["🏠 Home Page<br/>5,000 Sessions"] -->|"Drop: 20.26%"| B["📱 Product Page<br/>3,987 Sessions"]
+    B -->|"⚠️ DROP: 59.89%<br/>2,388 Lost Sessions"| C["🛒 Cart Page<br/>1,599 Sessions"]
+    C -->|"Drop: 29.77%"| D["💳 Checkout<br/>1,123 Sessions"]
+    D -->|"Drop: 10.06%"| E["🎉 Confirmation<br/>1,010 Orders"]
 
     style B fill:#f9d5e5,stroke:#8b0000,stroke-width:2px
     style C fill:#d4edda,stroke:#155724,stroke-width:1px
